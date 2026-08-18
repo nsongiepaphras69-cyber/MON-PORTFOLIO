@@ -1,0 +1,187 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #082f62;
+  background-color: #f7f9fc;
+}
+
+header {
+  height: 64px;
+  padding: 0 12%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: white;
+  border-bottom: 1px solid #e7edf5;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+nav {
+  display: flex;
+  gap: 22px;
+  align-items: center;
+}
+
+nav a {
+  color: #36506e;
+  text-decoration: none;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+nav a:last-child {
+  padding: 10px 16px;
+  color: white;
+  background-color: #ee1635;
+  border-radius: 5px;
+}
+
+main {
+  max-width: 920px;
+  margin: auto;
+  padding: 70px 25px;
+}
+
+section {
+  margin-bottom: 75px;
+}
+
+#accueil {
+  text-align: center;
+  padding: 30px 0 50px;
+}
+
+#accueil h2 {
+  margin: 0 0 14px;
+  color: #092d5c;
+  font-size: 32px;
+}
+
+#accueil p {
+  max-width: 560px;
+  margin: 0 auto 28px;
+  color: #718198;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+#accueil a {
+  display: inline-block;
+  margin: 5px;
+  padding: 12px 20px;
+  border: 1px solid #0c4080;
+  border-radius: 6px;
+  color: #0c4080;
+  font-size: 13px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+#accueil a:first-of-type {
+  color: white;
+  background-color: #ee1635;
+  border-color: #ee1635;
+}
+
+#apropos h2,
+#projets h2 {
+  margin-bottom: 8px;
+  font-size: 24px;
+  color: #092d5c;
+}
+
+#apropos h2::before,
+#projets h2::before {
+  display: block;
+  margin-bottom: 8px;
+  color: #ee1635;
+  font-size: 10px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  content: "Découvrir";
+}
+
+#apropos {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+}
+
+#apropos h2 {
+  grid-column: 1 / -1;
+}
+
+#apropos p {
+  margin: 0;
+  padding: 22px;
+  background-color: white;
+  border: 1px solid #e7edf5;
+  border-radius: 7px;
+  color: #526982;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+#apropos p:first-of-type {
+  border: 3px solid #f323c9;
+}
+
+#projets {
+  padding-top: 10px;
+}
+
+#projets p {
+  padding: 22px;
+  color: #1d3557;
+  background-color: white;
+  border-left: 3px solid #ee1635;
+  border-radius: 6px;
+  box-shadow: 0 2px 12px rgb(30 60 90 / 6%);
+  line-height: 1.6;
+}
+
+#projets p:last-child {
+  color: #718198;
+  font-style: italic;
+}
+
+footer {
+  padding: 25px;
+  color: #718198;
+  background-color: white;
+  border-top: 1px solid #e7edf5;
+  font-size: 11px;
+  text-align: center;
+}
+
+@media (max-width: 650px) {
+  header {
+    height: auto;
+    padding: 18px;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  nav {
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  #accueil h2 {
+    font-size: 25px;
+  }
+
+  #apropos {
+    grid-template-columns: 1fr;
+  }
+}
